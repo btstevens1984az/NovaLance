@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store
+*.log
+
+# Keep music folder docs, never commit personal/copyrighted audio
+music/*
+!music/README.txt
+
+# Local capture scratch
+media/_frames/
